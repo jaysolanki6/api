@@ -30,7 +30,7 @@ class _DashboardState extends State<Dashboard> {
               elevation: 0,
               centerTitle: true,
               title: const Text(
-                "INVENTORY22",
+                "INVENTORY11",
                 style: TextStyle(
                   color: Colors.white,
                   fontWeight: FontWeight.w200,
